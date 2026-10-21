@@ -78,5 +78,100 @@
         "punten": 0
       }
     ]
+  },
+  {
+    "datum": "2026-10-16",
+    "klassement": [
+      {
+        "naam": "Chris",
+        "positie": 1,
+        "punten": 13
+      },
+      {
+        "naam": "Kurt",
+        "positie": 2,
+        "punten": 13
+      },
+      {
+        "naam": "Diego",
+        "positie": 3,
+        "punten": 11
+      },
+      {
+        "naam": "Hannek",
+        "positie": 4,
+        "punten": 11
+      },
+      {
+        "naam": "Digo",
+        "positie": 5,
+        "punten": 10
+      },
+      {
+        "naam": "Dante",
+        "positie": 6,
+        "punten": 9
+      },
+      {
+        "naam": "Nico D",
+        "positie": 7,
+        "punten": 9
+      },
+      {
+        "naam": "Philippe",
+        "positie": 8,
+        "punten": 8
+      },
+      {
+        "naam": "Kenji",
+        "positie": 9,
+        "punten": 8
+      },
+      {
+        "naam": "Kristof T",
+        "positie": 10,
+        "punten": 6
+      },
+      {
+        "naam": "Dylan",
+        "positie": 11,
+        "punten": 6
+      },
+      {
+        "naam": "Ewoud",
+        "positie": 12,
+        "punten": 5
+      },
+      {
+        "naam": "Michiel",
+        "positie": 13,
+        "punten": 4
+      },
+      {
+        "naam": "Kristof M",
+        "positie": 14,
+        "punten": 4
+      },
+      {
+        "naam": "Bjorn",
+        "positie": 15,
+        "punten": 4
+      },
+      {
+        "naam": "Jari",
+        "positie": 16,
+        "punten": 2
+      },
+      {
+        "naam": "Dave",
+        "positie": 17,
+        "punten": 1
+      },
+      {
+        "naam": "Milan",
+        "positie": 18,
+        "punten": 1
+      }
+    ]
   }
 ]

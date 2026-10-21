@@ -1,12 +1,12 @@
 [
   {
     "naam": "Dante",
-    "gespeeld": 4,
+    "gespeeld": 7,
     "gewonnen": 4,
-    "verloren": 0,
-    "legsPlus": 8,
-    "legsMin": 1,
-    "punten": 8,
+    "verloren": 3,
+    "legsPlus": 9,
+    "legsMin": 7,
+    "punten": 9,
     "matchen": [
       {
         "id": "2026-09-18_Dante_vs_Dave_2-0",
@@ -41,6 +41,33 @@
         "thuis": "Digo",
         "uit": "Dante",
         "uitslag": "0-2",
+        "groep": "Groep1",
+        "puntenTellen": true
+      },
+      {
+        "id": "2026-10-16_Dante_vs_Kurt_0-2",
+        "datum": "2026-10-16",
+        "thuis": "Dante",
+        "uit": "Kurt",
+        "uitslag": "0-2",
+        "groep": "Groep1",
+        "puntenTellen": true
+      },
+      {
+        "id": "2026-10-16_Dante_vs_Chris_0-2",
+        "datum": "2026-10-16",
+        "thuis": "Dante",
+        "uit": "Chris",
+        "uitslag": "0-2",
+        "groep": "Groep1",
+        "puntenTellen": true
+      },
+      {
+        "id": "2026-10-16_Hannek_vs_Dante_2-1",
+        "datum": "2026-10-16",
+        "thuis": "Hannek",
+        "uit": "Dante",
+        "uitslag": "2-1",
         "groep": "Groep1",
         "puntenTellen": true
       }
@@ -62,26 +89,36 @@
         "datum": "2026-09-18",
         "score": 103,
         "hoeveelheid": 1
+      },
+      {
+        "datum": "2026-09-18",
+        "score": 140,
+        "hoeveelheid": 1
+      },
+      {
+        "datum": "2026-09-18",
+        "score": 121,
+        "hoeveelheid": 2
       }
     ],
     "hoogsteUitworpen": [],
     "vorigeData": {
-      "gespeeld": 0,
-      "gewonnen": 0,
+      "gespeeld": 4,
+      "gewonnen": 4,
       "verloren": 0,
-      "legsPlus": 0,
-      "legsMin": 0,
-      "punten": 0
+      "legsPlus": 8,
+      "legsMin": 1,
+      "punten": 8
     }
   },
   {
     "naam": "Dave",
-    "gespeeld": 4,
+    "gespeeld": 7,
     "gewonnen": 0,
-    "verloren": 4,
-    "legsPlus": 0,
-    "legsMin": 8,
-    "punten": 0,
+    "verloren": 7,
+    "legsPlus": 1,
+    "legsMin": 14,
+    "punten": 1,
     "matchen": [
       {
         "id": "2026-09-18_Dante_vs_Dave_2-0",
@@ -118,6 +155,33 @@
         "uitslag": "0-2",
         "groep": "Groep1",
         "puntenTellen": true
+      },
+      {
+        "id": "2026-10-16_Dave_vs_Bjorn_1-2",
+        "datum": "2026-10-16",
+        "thuis": "Dave",
+        "uit": "Bjorn",
+        "uitslag": "1-2",
+        "groep": "Groep4",
+        "puntenTellen": true
+      },
+      {
+        "id": "2026-10-16_Dave_vs_Dylan_0-2",
+        "datum": "2026-10-16",
+        "thuis": "Dave",
+        "uit": "Dylan",
+        "uitslag": "0-2",
+        "groep": "Groep4",
+        "puntenTellen": true
+      },
+      {
+        "id": "2026-10-16_Jari_vs_Dave_2-0",
+        "datum": "2026-10-16",
+        "thuis": "Jari",
+        "uit": "Dave",
+        "uitslag": "2-0",
+        "groep": "Groep4",
+        "puntenTellen": true
       }
     ],
     "boetes": [
@@ -125,27 +189,32 @@
         "id": "2026-09-18_Dave_3",
         "datum": "2026-09-18",
         "hoeveelheid": 3
+      },
+      {
+        "id": "2026-09-18_Dave_1",
+        "datum": "2026-09-18",
+        "hoeveelheid": 1
       }
     ],
     "hoogsteWorpen": [],
     "hoogsteUitworpen": [],
     "vorigeData": {
-      "gespeeld": 0,
+      "gespeeld": 4,
       "gewonnen": 0,
-      "verloren": 0,
+      "verloren": 4,
       "legsPlus": 0,
-      "legsMin": 0,
+      "legsMin": 8,
       "punten": 0
     }
   },
   {
     "naam": "Digo",
-    "gespeeld": 4,
-    "gewonnen": 3,
-    "verloren": 1,
-    "legsPlus": 6,
-    "legsMin": 2,
-    "punten": 6,
+    "gespeeld": 7,
+    "gewonnen": 4,
+    "verloren": 3,
+    "legsPlus": 10,
+    "legsMin": 7,
+    "punten": 10,
     "matchen": [
       {
         "id": "2026-09-18_Digo_vs_Michiel_2-0",
@@ -182,6 +251,33 @@
         "uitslag": "0-2",
         "groep": "Groep1",
         "puntenTellen": true
+      },
+      {
+        "id": "2026-10-16_Digo_vs_Diego_1-2",
+        "datum": "2026-10-16",
+        "thuis": "Digo",
+        "uit": "Diego",
+        "uitslag": "1-2",
+        "groep": "Groep2",
+        "puntenTellen": true
+      },
+      {
+        "id": "2026-10-16_Digo_vs_Ewoud_2-1",
+        "datum": "2026-10-16",
+        "thuis": "Digo",
+        "uit": "Ewoud",
+        "uitslag": "2-1",
+        "groep": "Groep2",
+        "puntenTellen": true
+      },
+      {
+        "id": "2026-10-16_Philippe_vs_Digo_2-1",
+        "datum": "2026-10-16",
+        "thuis": "Philippe",
+        "uit": "Digo",
+        "uitslag": "2-1",
+        "groep": "Groep2",
+        "puntenTellen": true
       }
     ],
     "boetes": [
@@ -189,27 +285,38 @@
         "id": "2026-09-18_Digo_3",
         "datum": "2026-09-18",
         "hoeveelheid": 3
+      },
+      {
+        "id": "2026-09-18_Digo_7",
+        "datum": "2026-09-18",
+        "hoeveelheid": 7
       }
     ],
-    "hoogsteWorpen": [],
+    "hoogsteWorpen": [
+      {
+        "datum": "2026-09-18",
+        "score": 121,
+        "hoeveelheid": 1
+      }
+    ],
     "hoogsteUitworpen": [],
     "vorigeData": {
-      "gespeeld": 0,
-      "gewonnen": 0,
-      "verloren": 0,
-      "legsPlus": 0,
-      "legsMin": 0,
-      "punten": 0
+      "gespeeld": 4,
+      "gewonnen": 3,
+      "verloren": 1,
+      "legsPlus": 6,
+      "legsMin": 2,
+      "punten": 6
     }
   },
   {
     "naam": "Michiel",
-    "gespeeld": 4,
-    "gewonnen": 1,
-    "verloren": 3,
-    "legsPlus": 2,
-    "legsMin": 6,
-    "punten": 2,
+    "gespeeld": 7,
+    "gewonnen": 2,
+    "verloren": 5,
+    "legsPlus": 4,
+    "legsMin": 11,
+    "punten": 4,
     "matchen": [
       {
         "id": "2026-09-18_Digo_vs_Michiel_2-0",
@@ -246,6 +353,33 @@
         "uitslag": "0-2",
         "groep": "Groep1",
         "puntenTellen": true
+      },
+      {
+        "id": "2026-10-16_Michiel_vs_Kristof T_0-2",
+        "datum": "2026-10-16",
+        "thuis": "Michiel",
+        "uit": "Kristof T",
+        "uitslag": "0-2",
+        "groep": "Groep3",
+        "puntenTellen": true
+      },
+      {
+        "id": "2026-10-16_Kristof M_vs_Michiel_1-2",
+        "datum": "2026-10-16",
+        "thuis": "Kristof M",
+        "uit": "Michiel",
+        "uitslag": "1-2",
+        "groep": "Groep3",
+        "puntenTellen": true
+      },
+      {
+        "id": "2026-10-16_Michiel_vs_Nico D_0-2",
+        "datum": "2026-10-16",
+        "thuis": "Michiel",
+        "uit": "Nico D",
+        "uitslag": "0-2",
+        "groep": "Groep3",
+        "puntenTellen": true
       }
     ],
     "boetes": [
@@ -253,27 +387,32 @@
         "id": "2026-09-18_Michiel_2",
         "datum": "2026-09-18",
         "hoeveelheid": 2
+      },
+      {
+        "id": "2026-09-18_Michiel_1",
+        "datum": "2026-09-18",
+        "hoeveelheid": 1
       }
     ],
     "hoogsteWorpen": [],
     "hoogsteUitworpen": [],
     "vorigeData": {
-      "gespeeld": 0,
-      "gewonnen": 0,
-      "verloren": 0,
-      "legsPlus": 0,
-      "legsMin": 0,
-      "punten": 0
+      "gespeeld": 4,
+      "gewonnen": 1,
+      "verloren": 3,
+      "legsPlus": 2,
+      "legsMin": 6,
+      "punten": 2
     }
   },
   {
     "naam": "Diego",
-    "gespeeld": 4,
-    "gewonnen": 2,
+    "gespeeld": 7,
+    "gewonnen": 5,
     "verloren": 2,
-    "legsPlus": 5,
-    "legsMin": 4,
-    "punten": 5,
+    "legsPlus": 11,
+    "legsMin": 5,
+    "punten": 11,
     "matchen": [
       {
         "id": "2026-09-18_Diego_vs_Dante_1-2",
@@ -310,6 +449,33 @@
         "uitslag": "0-2",
         "groep": "Groep1",
         "puntenTellen": true
+      },
+      {
+        "id": "2026-10-16_Digo_vs_Diego_1-2",
+        "datum": "2026-10-16",
+        "thuis": "Digo",
+        "uit": "Diego",
+        "uitslag": "1-2",
+        "groep": "Groep2",
+        "puntenTellen": true
+      },
+      {
+        "id": "2026-10-16_Diego_vs_Philippe_2-0",
+        "datum": "2026-10-16",
+        "thuis": "Diego",
+        "uit": "Philippe",
+        "uitslag": "2-0",
+        "groep": "Groep2",
+        "puntenTellen": true
+      },
+      {
+        "id": "2026-10-16_Ewoud_vs_Diego_0-2",
+        "datum": "2026-10-16",
+        "thuis": "Ewoud",
+        "uit": "Diego",
+        "uitslag": "0-2",
+        "groep": "Groep2",
+        "puntenTellen": true
       }
     ],
     "boetes": [
@@ -324,26 +490,36 @@
         "datum": "2026-09-18",
         "score": 160,
         "hoeveelheid": 1
+      },
+      {
+        "datum": "2026-09-18",
+        "score": 134,
+        "hoeveelheid": 1
+      },
+      {
+        "datum": "2026-09-18",
+        "score": 140,
+        "hoeveelheid": 1
       }
     ],
     "hoogsteUitworpen": [],
     "vorigeData": {
-      "gespeeld": 0,
-      "gewonnen": 0,
-      "verloren": 0,
-      "legsPlus": 0,
-      "legsMin": 0,
-      "punten": 0
+      "gespeeld": 4,
+      "gewonnen": 2,
+      "verloren": 2,
+      "legsPlus": 5,
+      "legsMin": 4,
+      "punten": 5
     }
   },
   {
     "naam": "Kristof M",
-    "gespeeld": 4,
+    "gespeeld": 7,
     "gewonnen": 1,
-    "verloren": 3,
-    "legsPlus": 3,
-    "legsMin": 7,
-    "punten": 3,
+    "verloren": 6,
+    "legsPlus": 4,
+    "legsMin": 13,
+    "punten": 4,
     "matchen": [
       {
         "id": "2026-09-18_Kristof M_vs_Chris_0-2",
@@ -380,6 +556,33 @@
         "uitslag": "1-2",
         "groep": "Groep2",
         "puntenTellen": true
+      },
+      {
+        "id": "2026-10-16_Kristof M_vs_Nico D_0-2",
+        "datum": "2026-10-16",
+        "thuis": "Kristof M",
+        "uit": "Nico D",
+        "uitslag": "0-2",
+        "groep": "Groep3",
+        "puntenTellen": true
+      },
+      {
+        "id": "2026-10-16_Kristof M_vs_Michiel_1-2",
+        "datum": "2026-10-16",
+        "thuis": "Kristof M",
+        "uit": "Michiel",
+        "uitslag": "1-2",
+        "groep": "Groep3",
+        "puntenTellen": true
+      },
+      {
+        "id": "2026-10-16_Kristof T_vs_Kristof M_2-0",
+        "datum": "2026-10-16",
+        "thuis": "Kristof T",
+        "uit": "Kristof M",
+        "uitslag": "2-0",
+        "groep": "Groep3",
+        "puntenTellen": true
       }
     ],
     "boetes": [
@@ -387,6 +590,11 @@
         "id": "2026-09-18_Kristof M_1",
         "datum": "2026-09-18",
         "hoeveelheid": 1
+      },
+      {
+        "id": "2026-09-18_Kristof M_2",
+        "datum": "2026-09-18",
+        "hoeveelheid": 2
       }
     ],
     "hoogsteWorpen": [
@@ -403,22 +611,22 @@
     ],
     "hoogsteUitworpen": [],
     "vorigeData": {
-      "gespeeld": 0,
-      "gewonnen": 0,
-      "verloren": 0,
-      "legsPlus": 0,
-      "legsMin": 0,
-      "punten": 0
+      "gespeeld": 4,
+      "gewonnen": 1,
+      "verloren": 3,
+      "legsPlus": 3,
+      "legsMin": 7,
+      "punten": 3
     }
   },
   {
     "naam": "Chris",
-    "gespeeld": 4,
-    "gewonnen": 3,
+    "gespeeld": 7,
+    "gewonnen": 6,
     "verloren": 1,
-    "legsPlus": 7,
-    "legsMin": 2,
-    "punten": 7,
+    "legsPlus": 13,
+    "legsMin": 4,
+    "punten": 13,
     "matchen": [
       {
         "id": "2026-09-18_Kristof M_vs_Chris_0-2",
@@ -455,6 +663,33 @@
         "uitslag": "1-2",
         "groep": "Groep2",
         "puntenTellen": true
+      },
+      {
+        "id": "2026-10-16_Chris_vs_Hannek_2-1",
+        "datum": "2026-10-16",
+        "thuis": "Chris",
+        "uit": "Hannek",
+        "uitslag": "2-1",
+        "groep": "Groep1",
+        "puntenTellen": true
+      },
+      {
+        "id": "2026-10-16_Dante_vs_Chris_0-2",
+        "datum": "2026-10-16",
+        "thuis": "Dante",
+        "uit": "Chris",
+        "uitslag": "0-2",
+        "groep": "Groep1",
+        "puntenTellen": true
+      },
+      {
+        "id": "2026-10-16_Chris_vs_Kurt_2-1",
+        "datum": "2026-10-16",
+        "thuis": "Chris",
+        "uit": "Kurt",
+        "uitslag": "2-1",
+        "groep": "Groep1",
+        "puntenTellen": true
       }
     ],
     "boetes": [],
@@ -472,6 +707,11 @@
       {
         "datum": "2026-09-18",
         "score": 125,
+        "hoeveelheid": 1
+      },
+      {
+        "datum": "2026-09-18",
+        "score": 140,
         "hoeveelheid": 1
       }
     ],
@@ -493,12 +733,12 @@
       }
     ],
     "vorigeData": {
-      "gespeeld": 0,
-      "gewonnen": 0,
-      "verloren": 0,
-      "legsPlus": 0,
-      "legsMin": 0,
-      "punten": 0
+      "gespeeld": 4,
+      "gewonnen": 3,
+      "verloren": 1,
+      "legsPlus": 7,
+      "legsMin": 2,
+      "punten": 7
     }
   },
   {
@@ -557,22 +797,22 @@
     "hoogsteWorpen": [],
     "hoogsteUitworpen": [],
     "vorigeData": {
-      "gespeeld": 0,
+      "gespeeld": 4,
       "gewonnen": 0,
-      "verloren": 0,
-      "legsPlus": 0,
-      "legsMin": 0,
-      "punten": 0
+      "verloren": 4,
+      "legsPlus": 1,
+      "legsMin": 8,
+      "punten": 1
     }
   },
   {
     "naam": "Kurt",
-    "gespeeld": 4,
-    "gewonnen": 4,
-    "verloren": 0,
-    "legsPlus": 8,
-    "legsMin": 1,
-    "punten": 8,
+    "gespeeld": 7,
+    "gewonnen": 6,
+    "verloren": 1,
+    "legsPlus": 13,
+    "legsMin": 4,
+    "punten": 13,
     "matchen": [
       {
         "id": "2026-09-18_Milan_vs_Kurt_0-2",
@@ -609,6 +849,33 @@
         "uitslag": "1-2",
         "groep": "Groep2",
         "puntenTellen": true
+      },
+      {
+        "id": "2026-10-16_Dante_vs_Kurt_0-2",
+        "datum": "2026-10-16",
+        "thuis": "Dante",
+        "uit": "Kurt",
+        "uitslag": "0-2",
+        "groep": "Groep1",
+        "puntenTellen": true
+      },
+      {
+        "id": "2026-10-16_Kurt_vs_Hannek_2-1",
+        "datum": "2026-10-16",
+        "thuis": "Kurt",
+        "uit": "Hannek",
+        "uitslag": "2-1",
+        "groep": "Groep1",
+        "puntenTellen": true
+      },
+      {
+        "id": "2026-10-16_Chris_vs_Kurt_2-1",
+        "datum": "2026-10-16",
+        "thuis": "Chris",
+        "uit": "Kurt",
+        "uitslag": "2-1",
+        "groep": "Groep1",
+        "puntenTellen": true
       }
     ],
     "boetes": [
@@ -635,25 +902,30 @@
         "datum": "2026-09-18",
         "score": 90,
         "hoeveelheid": 1
+      },
+      {
+        "datum": "2026-09-18",
+        "score": 94,
+        "hoeveelheid": 1
       }
     ],
     "vorigeData": {
-      "gespeeld": 0,
-      "gewonnen": 0,
+      "gespeeld": 4,
+      "gewonnen": 4,
       "verloren": 0,
-      "legsPlus": 0,
-      "legsMin": 0,
-      "punten": 0
+      "legsPlus": 8,
+      "legsMin": 1,
+      "punten": 8
     }
   },
   {
     "naam": "Philippe",
-    "gespeeld": 4,
-    "gewonnen": 2,
-    "verloren": 2,
-    "legsPlus": 4,
-    "legsMin": 5,
-    "punten": 4,
+    "gespeeld": 7,
+    "gewonnen": 4,
+    "verloren": 3,
+    "legsPlus": 8,
+    "legsMin": 8,
+    "punten": 8,
     "matchen": [
       {
         "id": "2026-09-18_Philippe_vs_Kristof M_2-1",
@@ -690,6 +962,33 @@
         "uitslag": "2-0",
         "groep": "Groep2",
         "puntenTellen": true
+      },
+      {
+        "id": "2026-10-16_Ewoud_vs_Philippe_0-2",
+        "datum": "2026-10-16",
+        "thuis": "Ewoud",
+        "uit": "Philippe",
+        "uitslag": "0-2",
+        "groep": "Groep2",
+        "puntenTellen": true
+      },
+      {
+        "id": "2026-10-16_Diego_vs_Philippe_2-0",
+        "datum": "2026-10-16",
+        "thuis": "Diego",
+        "uit": "Philippe",
+        "uitslag": "2-0",
+        "groep": "Groep2",
+        "puntenTellen": true
+      },
+      {
+        "id": "2026-10-16_Philippe_vs_Digo_2-1",
+        "datum": "2026-10-16",
+        "thuis": "Philippe",
+        "uit": "Digo",
+        "uitslag": "2-1",
+        "groep": "Groep2",
+        "puntenTellen": true
       }
     ],
     "boetes": [],
@@ -707,22 +1006,22 @@
     ],
     "hoogsteUitworpen": [],
     "vorigeData": {
-      "gespeeld": 0,
-      "gewonnen": 0,
-      "verloren": 0,
-      "legsPlus": 0,
-      "legsMin": 0,
-      "punten": 0
+      "gespeeld": 4,
+      "gewonnen": 2,
+      "verloren": 2,
+      "legsPlus": 4,
+      "legsMin": 5,
+      "punten": 4
     }
   },
   {
     "naam": "Hannek",
-    "gespeeld": 4,
-    "gewonnen": 3,
-    "verloren": 1,
-    "legsPlus": 7,
-    "legsMin": 2,
-    "punten": 7,
+    "gespeeld": 7,
+    "gewonnen": 4,
+    "verloren": 3,
+    "legsPlus": 11,
+    "legsMin": 7,
+    "punten": 11,
     "matchen": [
       {
         "id": "2026-09-18_Hannek_vs_Kristof T_2-0",
@@ -759,6 +1058,33 @@
         "uitslag": "0-2",
         "groep": "Groep3",
         "puntenTellen": true
+      },
+      {
+        "id": "2026-10-16_Chris_vs_Hannek_2-1",
+        "datum": "2026-10-16",
+        "thuis": "Chris",
+        "uit": "Hannek",
+        "uitslag": "2-1",
+        "groep": "Groep1",
+        "puntenTellen": true
+      },
+      {
+        "id": "2026-10-16_Kurt_vs_Hannek_2-1",
+        "datum": "2026-10-16",
+        "thuis": "Kurt",
+        "uit": "Hannek",
+        "uitslag": "2-1",
+        "groep": "Groep1",
+        "puntenTellen": true
+      },
+      {
+        "id": "2026-10-16_Hannek_vs_Dante_2-1",
+        "datum": "2026-10-16",
+        "thuis": "Hannek",
+        "uit": "Dante",
+        "uitslag": "2-1",
+        "groep": "Groep1",
+        "puntenTellen": true
       }
     ],
     "boetes": [
@@ -778,6 +1104,11 @@
         "datum": "2026-09-18",
         "score": 140,
         "hoeveelheid": 1
+      },
+      {
+        "datum": "2026-09-18",
+        "score": 125,
+        "hoeveelheid": 1
       }
     ],
     "hoogsteUitworpen": [
@@ -788,22 +1119,22 @@
       }
     ],
     "vorigeData": {
-      "gespeeld": 0,
-      "gewonnen": 0,
-      "verloren": 0,
-      "legsPlus": 0,
-      "legsMin": 0,
-      "punten": 0
+      "gespeeld": 4,
+      "gewonnen": 3,
+      "verloren": 1,
+      "legsPlus": 7,
+      "legsMin": 2,
+      "punten": 7
     }
   },
   {
     "naam": "Kristof T",
-    "gespeeld": 4,
-    "gewonnen": 0,
-    "verloren": 4,
-    "legsPlus": 1,
-    "legsMin": 8,
-    "punten": 1,
+    "gespeeld": 7,
+    "gewonnen": 2,
+    "verloren": 5,
+    "legsPlus": 6,
+    "legsMin": 10,
+    "punten": 6,
     "matchen": [
       {
         "id": "2026-09-18_Hannek_vs_Kristof T_2-0",
@@ -840,6 +1171,33 @@
         "uitslag": "0-2",
         "groep": "Groep3",
         "puntenTellen": true
+      },
+      {
+        "id": "2026-10-16_Michiel_vs_Kristof T_0-2",
+        "datum": "2026-10-16",
+        "thuis": "Michiel",
+        "uit": "Kristof T",
+        "uitslag": "0-2",
+        "groep": "Groep3",
+        "puntenTellen": true
+      },
+      {
+        "id": "2026-10-16_Nico D_vs_Kristof T_2-1",
+        "datum": "2026-10-16",
+        "thuis": "Nico D",
+        "uit": "Kristof T",
+        "uitslag": "2-1",
+        "groep": "Groep3",
+        "puntenTellen": true
+      },
+      {
+        "id": "2026-10-16_Kristof T_vs_Kristof M_2-0",
+        "datum": "2026-10-16",
+        "thuis": "Kristof T",
+        "uit": "Kristof M",
+        "uitslag": "2-0",
+        "groep": "Groep3",
+        "puntenTellen": true
       }
     ],
     "boetes": [
@@ -847,27 +1205,38 @@
         "id": "2026-09-18_Kristof T_3",
         "datum": "2026-09-18",
         "hoeveelheid": 3
+      },
+      {
+        "id": "2026-09-18_Kristof T_1",
+        "datum": "2026-09-18",
+        "hoeveelheid": 1
       }
     ],
-    "hoogsteWorpen": [],
+    "hoogsteWorpen": [
+      {
+        "datum": "2026-09-18",
+        "score": 140,
+        "hoeveelheid": 1
+      }
+    ],
     "hoogsteUitworpen": [],
     "vorigeData": {
-      "gespeeld": 0,
+      "gespeeld": 4,
       "gewonnen": 0,
-      "verloren": 0,
-      "legsPlus": 0,
-      "legsMin": 0,
-      "punten": 0
+      "verloren": 4,
+      "legsPlus": 1,
+      "legsMin": 8,
+      "punten": 1
     }
   },
   {
     "naam": "Nico D",
-    "gespeeld": 4,
-    "gewonnen": 1,
+    "gespeeld": 7,
+    "gewonnen": 4,
     "verloren": 3,
-    "legsPlus": 3,
-    "legsMin": 7,
-    "punten": 3,
+    "legsPlus": 9,
+    "legsMin": 8,
+    "punten": 9,
     "matchen": [
       {
         "id": "2026-09-18_Nico D_vs_Kenji_1-2",
@@ -904,6 +1273,33 @@
         "uitslag": "2-0",
         "groep": "Groep3",
         "puntenTellen": true
+      },
+      {
+        "id": "2026-10-16_Kristof M_vs_Nico D_0-2",
+        "datum": "2026-10-16",
+        "thuis": "Kristof M",
+        "uit": "Nico D",
+        "uitslag": "0-2",
+        "groep": "Groep3",
+        "puntenTellen": true
+      },
+      {
+        "id": "2026-10-16_Nico D_vs_Kristof T_2-1",
+        "datum": "2026-10-16",
+        "thuis": "Nico D",
+        "uit": "Kristof T",
+        "uitslag": "2-1",
+        "groep": "Groep3",
+        "puntenTellen": true
+      },
+      {
+        "id": "2026-10-16_Michiel_vs_Nico D_0-2",
+        "datum": "2026-10-16",
+        "thuis": "Michiel",
+        "uit": "Nico D",
+        "uitslag": "0-2",
+        "groep": "Groep3",
+        "puntenTellen": true
       }
     ],
     "boetes": [
@@ -911,17 +1307,28 @@
         "id": "2026-09-18_Nico D_5",
         "datum": "2026-09-18",
         "hoeveelheid": 5
+      },
+      {
+        "id": "2026-09-18_Nico D_1",
+        "datum": "2026-09-18",
+        "hoeveelheid": 1
       }
     ],
-    "hoogsteWorpen": [],
+    "hoogsteWorpen": [
+      {
+        "datum": "2026-09-18",
+        "score": 140,
+        "hoeveelheid": 1
+      }
+    ],
     "hoogsteUitworpen": [],
     "vorigeData": {
-      "gespeeld": 0,
-      "gewonnen": 0,
-      "verloren": 0,
-      "legsPlus": 0,
-      "legsMin": 0,
-      "punten": 0
+      "gespeeld": 4,
+      "gewonnen": 1,
+      "verloren": 3,
+      "legsPlus": 3,
+      "legsMin": 7,
+      "punten": 3
     }
   },
   {
@@ -980,22 +1387,22 @@
     ],
     "hoogsteUitworpen": [],
     "vorigeData": {
-      "gespeeld": 0,
-      "gewonnen": 0,
+      "gespeeld": 4,
+      "gewonnen": 4,
       "verloren": 0,
-      "legsPlus": 0,
-      "legsMin": 0,
-      "punten": 0
+      "legsPlus": 8,
+      "legsMin": 2,
+      "punten": 8
     }
   },
   {
     "naam": "Ewoud",
-    "gespeeld": 4,
+    "gespeeld": 7,
     "gewonnen": 2,
-    "verloren": 2,
-    "legsPlus": 4,
-    "legsMin": 4,
-    "punten": 4,
+    "verloren": 5,
+    "legsPlus": 5,
+    "legsMin": 10,
+    "punten": 5,
     "matchen": [
       {
         "id": "2026-09-18_Ewoud_vs_Hannek_0-2",
@@ -1032,6 +1439,33 @@
         "uitslag": "2-0",
         "groep": "Groep3",
         "puntenTellen": true
+      },
+      {
+        "id": "2026-10-16_Ewoud_vs_Philippe_0-2",
+        "datum": "2026-10-16",
+        "thuis": "Ewoud",
+        "uit": "Philippe",
+        "uitslag": "0-2",
+        "groep": "Groep2",
+        "puntenTellen": true
+      },
+      {
+        "id": "2026-10-16_Digo_vs_Ewoud_2-1",
+        "datum": "2026-10-16",
+        "thuis": "Digo",
+        "uit": "Ewoud",
+        "uitslag": "2-1",
+        "groep": "Groep2",
+        "puntenTellen": true
+      },
+      {
+        "id": "2026-10-16_Ewoud_vs_Diego_0-2",
+        "datum": "2026-10-16",
+        "thuis": "Ewoud",
+        "uit": "Diego",
+        "uitslag": "0-2",
+        "groep": "Groep2",
+        "puntenTellen": true
       }
     ],
     "boetes": [
@@ -1039,9 +1473,20 @@
         "id": "2026-09-18_Ewoud_8",
         "datum": "2026-09-18",
         "hoeveelheid": 8
+      },
+      {
+        "id": "2026-09-18_Ewoud_3",
+        "datum": "2026-09-18",
+        "hoeveelheid": 3
       }
     ],
-    "hoogsteWorpen": [],
+    "hoogsteWorpen": [
+      {
+        "datum": "2026-09-18",
+        "score": 109,
+        "hoeveelheid": 1
+      }
+    ],
     "hoogsteUitworpen": [
       {
         "datum": "2026-09-18",
@@ -1049,6 +1494,183 @@
         "hoeveelheid": 1
       }
     ],
+    "vorigeData": {
+      "gespeeld": 4,
+      "gewonnen": 2,
+      "verloren": 2,
+      "legsPlus": 4,
+      "legsMin": 4,
+      "punten": 4
+    }
+  },
+  {
+    "naam": "Bjorn",
+    "gespeeld": 3,
+    "gewonnen": 2,
+    "verloren": 1,
+    "legsPlus": 4,
+    "legsMin": 3,
+    "punten": 4,
+    "matchen": [
+      {
+        "id": "2026-10-16_Dave_vs_Bjorn_1-2",
+        "datum": "2026-10-16",
+        "thuis": "Dave",
+        "uit": "Bjorn",
+        "uitslag": "1-2",
+        "groep": "Groep4",
+        "puntenTellen": true
+      },
+      {
+        "id": "2026-10-16_Bjorn_vs_Jari_2-0",
+        "datum": "2026-10-16",
+        "thuis": "Bjorn",
+        "uit": "Jari",
+        "uitslag": "2-0",
+        "groep": "Groep4",
+        "puntenTellen": true
+      },
+      {
+        "id": "2026-10-16_Dylan_vs_Bjorn_2-0",
+        "datum": "2026-10-16",
+        "thuis": "Dylan",
+        "uit": "Bjorn",
+        "uitslag": "2-0",
+        "groep": "Groep4",
+        "puntenTellen": true
+      }
+    ],
+    "boetes": [
+      {
+        "id": "2026-09-18_Bjorn_2",
+        "datum": "2026-09-18",
+        "hoeveelheid": 2
+      }
+    ],
+    "hoogsteWorpen": [
+      {
+        "datum": "2026-09-18",
+        "score": 126,
+        "hoeveelheid": 1
+      }
+    ],
+    "hoogsteUitworpen": [],
+    "vorigeData": {
+      "gespeeld": 0,
+      "gewonnen": 0,
+      "verloren": 0,
+      "legsPlus": 0,
+      "legsMin": 0,
+      "punten": 0
+    }
+  },
+  {
+    "naam": "Dylan",
+    "gespeeld": 3,
+    "gewonnen": 3,
+    "verloren": 0,
+    "legsPlus": 6,
+    "legsMin": 0,
+    "punten": 6,
+    "matchen": [
+      {
+        "id": "2026-10-16_Dylan_vs_Jari_2-0",
+        "datum": "2026-10-16",
+        "thuis": "Dylan",
+        "uit": "Jari",
+        "uitslag": "2-0",
+        "groep": "Groep4",
+        "puntenTellen": true
+      },
+      {
+        "id": "2026-10-16_Dave_vs_Dylan_0-2",
+        "datum": "2026-10-16",
+        "thuis": "Dave",
+        "uit": "Dylan",
+        "uitslag": "0-2",
+        "groep": "Groep4",
+        "puntenTellen": true
+      },
+      {
+        "id": "2026-10-16_Dylan_vs_Bjorn_2-0",
+        "datum": "2026-10-16",
+        "thuis": "Dylan",
+        "uit": "Bjorn",
+        "uitslag": "2-0",
+        "groep": "Groep4",
+        "puntenTellen": true
+      }
+    ],
+    "boetes": [
+      {
+        "id": "2026-09-18_Dylan_1",
+        "datum": "2026-09-18",
+        "hoeveelheid": 1
+      }
+    ],
+    "hoogsteWorpen": [
+      {
+        "datum": "2026-09-18",
+        "score": 140,
+        "hoeveelheid": 1
+      }
+    ],
+    "hoogsteUitworpen": [],
+    "vorigeData": {
+      "gespeeld": 0,
+      "gewonnen": 0,
+      "verloren": 0,
+      "legsPlus": 0,
+      "legsMin": 0,
+      "punten": 0
+    }
+  },
+  {
+    "naam": "Jari",
+    "gespeeld": 3,
+    "gewonnen": 1,
+    "verloren": 2,
+    "legsPlus": 2,
+    "legsMin": 4,
+    "punten": 2,
+    "matchen": [
+      {
+        "id": "2026-10-16_Dylan_vs_Jari_2-0",
+        "datum": "2026-10-16",
+        "thuis": "Dylan",
+        "uit": "Jari",
+        "uitslag": "2-0",
+        "groep": "Groep4",
+        "puntenTellen": true
+      },
+      {
+        "id": "2026-10-16_Bjorn_vs_Jari_2-0",
+        "datum": "2026-10-16",
+        "thuis": "Bjorn",
+        "uit": "Jari",
+        "uitslag": "2-0",
+        "groep": "Groep4",
+        "puntenTellen": true
+      },
+      {
+        "id": "2026-10-16_Jari_vs_Dave_2-0",
+        "datum": "2026-10-16",
+        "thuis": "Jari",
+        "uit": "Dave",
+        "uitslag": "2-0",
+        "groep": "Groep4",
+        "puntenTellen": true
+      }
+    ],
+    "boetes": [
+      {
+        "id": "2026-09-18_Jari_1",
+        "datum": "2026-09-18",
+        "hoeveelheid": 1
+      }
+    ],
+    "hoogsteWorpen": [],
+    "hoogsteUitworpen": [],
     "vorigeData": {
       "gespeeld": 0,
       "gewonnen": 0,
