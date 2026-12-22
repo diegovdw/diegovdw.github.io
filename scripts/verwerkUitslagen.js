@@ -1,27 +1,245 @@
+// Run the latest season in docs/assets/data/kalender.json:
+//   npm run generate:data
+// Generate a specific season (older seasons default to old/data_<season>):
+//   npm run generate:data -- --season 2025-2026
+// Override the output or input folder when needed:
+//   npm run generate:data -- --season 2026-2027 --output-dir docs/assets/data
+//   npm run generate:data -- --season 2026-2027 --input-dir input/data_2026_2027
+// Set bonusPerOntbrekendeSpeler on a calendar entry to override the default of 1.
+// Each member of a smaller group receives this bonus per missing player,
+// compared with the largest group on that date.
+
 const fs = require("fs");
 const path = require("path");
 const csv = require("csv-parser");
 
-const uitslagenPad = path.join(__dirname, "../input/uitslagen.csv"); //datum,speler1,speler2,score1,score2
-const boetesPad = path.join(__dirname, "../input/boetes.csv"); //datum,speler,hoeveelheid
-const scoresPad = path.join(__dirname, "../input/hoogste_worp.csv"); //datum,speler,score,hoeveelheid,type
-const spelersPad = path.join(__dirname, "../docs/assets/data/spelers.json");
-const ranglijstenPad = path.join(
-  __dirname,
-  "../docs/assets/data/ranglijsten.json",
+const usage = `Usage:
+  npm run generate:data
+  npm run generate:data -- --season YYYY-YYYY
+
+Options:
+  --season       Season to generate (default: latest season in the site calendar)
+  --input-dir    Input folder (default: input/data_YYYY_YYYY)
+  --output-dir   Output folder (default: site data for latest season, archive folder otherwise)
+  --calendar     Optional calendar JSON path; otherwise a matching season calendar is found
+  --help         Show this help
+
+Examples:
+  npm run generate:data
+  npm run generate:data -- --season 2025-2026
+  npm run generate:data -- --season 2026-2027 --output-dir docs/assets/data`;
+
+const rootDir = path.resolve(__dirname, "..");
+const options = parseArgs(process.argv.slice(2));
+
+if (options.help) {
+  console.log(usage);
+  process.exit(0);
+}
+
+const siteCalendarPath = path.join(
+  rootDir,
+  "docs",
+  "assets",
+  "data",
+  "kalender.json",
 );
-const kalenderPad = path.join(__dirname, "../docs/assets/data/kalender.json");
+const siteCalendar = readCalendarFile(siteCalendarPath);
+const latestSeason = getLatestSeason(siteCalendar);
+const season = options.season || latestSeason;
+const seasonFolder = season.replace("-", "_");
+const inputDir = path.resolve(
+  rootDir,
+  options.inputDir || path.join("input", `data_${seasonFolder}`),
+);
+const defaultOutputDir =
+  season === latestSeason
+    ? path.join("docs", "assets", "data")
+    : path.join("old", `data_${seasonFolder}`);
+const outputDir = path.resolve(rootDir, options.outputDir || defaultOutputDir);
+const uitslagenPad = path.join(inputDir, "uitslagen.csv");
+const boetesPad = path.join(inputDir, "boetes.csv");
+const scoresPad = path.join(inputDir, "hoogste_worp.csv");
+const spelersPad = path.join(outputDir, "spelers.json");
+const ranglijstenPad = path.join(outputDir, "ranglijsten.json");
 
 const uitslagen = [];
 const spelers = [];
 const gespeeldeMatchIds = new Set();
 const ranglijsten = [];
-const kalender = JSON.parse(fs.readFileSync(kalenderPad)).filter(item => item.seizoen === "2025-2026");
+const kalender = loadCalendar();
 
-function convertDate(dateStr) {
-  // verwacht: dd/MM/yyyy (bv. 19/09/2025)
-  const [dag, maand, jaar] = dateStr.split("/");
-  return `${jaar}-${maand.padStart(2, "0")}-${dag.padStart(2, "0")}`;
+function isValidSeason(value) {
+  const match = /^(\d{4})-(\d{4})$/.exec(value || "");
+  return match && Number(match[2]) === Number(match[1]) + 1;
+}
+
+function readCalendarFile(calendarPath) {
+  const calendarData = JSON.parse(fs.readFileSync(calendarPath, "utf8"));
+  if (!Array.isArray(calendarData)) {
+    throw new Error(`Calendar must contain a JSON array: ${calendarPath}`);
+  }
+
+  return calendarData;
+}
+
+function getLatestSeason(calendarData) {
+  const seasons = [
+    ...new Set(
+      calendarData
+        .map((item) => item.seizoen)
+        .filter((value) => isValidSeason(value)),
+    ),
+  ];
+
+  if (seasons.length === 0) {
+    throw new Error(`No valid seasons found in ${siteCalendarPath}`);
+  }
+
+  return seasons.sort(
+    (a, b) => Number(b.slice(0, 4)) - Number(a.slice(0, 4)),
+  )[0];
+}
+
+function parseArgs(args) {
+  const parsed = {};
+
+  for (let index = 0; index < args.length; index += 1) {
+    const argument = args[index];
+
+    if (argument === "--help" || argument === "-h") {
+      return { help: true };
+    }
+
+    if (!["--season", "--input-dir", "--output-dir", "--calendar"].includes(argument)) {
+      throw new Error(`Unknown option: ${argument}\n\n${usage}`);
+    }
+
+    const value = args[index + 1];
+    if (!value || value.startsWith("--")) {
+      throw new Error(`Missing value for ${argument}\n\n${usage}`);
+    }
+
+    const key = {
+      "--season": "season",
+      "--input-dir": "inputDir",
+      "--output-dir": "outputDir",
+      "--calendar": "calendar",
+    }[argument];
+
+    parsed[key] = value;
+    index += 1;
+  }
+
+  if (parsed.season && !isValidSeason(parsed.season)) {
+    throw new Error(`Invalid season "${parsed.season}". Use a format like 2026-2027.`);
+  }
+
+  return parsed;
+}
+
+function loadCalendar() {
+  const seasonFolderName = `data_${seasonFolder}`;
+  const candidates = options.calendar
+    ? [path.resolve(rootDir, options.calendar)]
+    : [
+        path.join(inputDir, "kalender.json"),
+        path.join(rootDir, "docs", "assets", "data", "kalender.json"),
+        path.join(rootDir, "old", seasonFolderName, "kalender.json"),
+      ];
+
+  for (const calendarPath of [...new Set(candidates)]) {
+    if (!fs.existsSync(calendarPath)) continue;
+
+    const calendarData = readCalendarFile(calendarPath);
+    const seasonCalendar = calendarData.filter((item) => item.seizoen === season);
+    if (seasonCalendar.length > 0) {
+      for (const item of seasonCalendar) {
+        if (
+          item.bonusPerOntbrekendeSpeler !== undefined &&
+          (!Number.isSafeInteger(item.bonusPerOntbrekendeSpeler) ||
+            item.bonusPerOntbrekendeSpeler < 0)
+        ) {
+          throw new Error(
+            `${calendarPath}, ${item.datum}: bonusPerOntbrekendeSpeler must be a non-negative whole number.`,
+          );
+        }
+      }
+
+      return seasonCalendar;
+    }
+  }
+
+  throw new Error(
+    `No calendar entries found for ${season}. Use --calendar to specify the correct calendar file.`,
+  );
+}
+
+function convertDate(dateStr, source, rowNumber) {
+  const match = /^(\d{2})\/(\d{2})\/(\d{4})$/.exec(dateStr || "");
+  if (!match) {
+    throw new Error(`${source}, row ${rowNumber}: expected date in dd/MM/yyyy format.`);
+  }
+
+  const [, dayText, monthText, yearText] = match;
+  const day = Number(dayText);
+  const month = Number(monthText);
+  const year = Number(yearText);
+  const parsedDate = new Date(Date.UTC(year, month - 1, day));
+
+  if (
+    parsedDate.getUTCFullYear() !== year ||
+    parsedDate.getUTCMonth() !== month - 1 ||
+    parsedDate.getUTCDate() !== day
+  ) {
+    throw new Error(`${source}, row ${rowNumber}: invalid date "${dateStr}".`);
+  }
+
+  const [seasonStart, seasonEnd] = season.split("-").map(Number);
+  const belongsToSeason =
+    (year === seasonStart && month >= 8) ||
+    (year === seasonEnd && month <= 7);
+
+  if (!belongsToSeason) {
+    throw new Error(
+      `${source}, row ${rowNumber}: date "${dateStr}" is outside season ${season}.`,
+    );
+  }
+
+  return `${yearText}-${monthText}-${dayText}`;
+}
+
+function parseInteger(value, field, source, rowNumber) {
+  if (!/^\d+$/.test(String(value ?? ""))) {
+    throw new Error(`${source}, row ${rowNumber}: "${field}" must be a whole number.`);
+  }
+
+  return Number(value);
+}
+
+function requireText(value, field, source, rowNumber) {
+  if (typeof value !== "string" || value.trim() === "") {
+    throw new Error(`${source}, row ${rowNumber}: "${field}" is required.`);
+  }
+
+  return value.trim();
+}
+
+function readCsv(filePath) {
+  return new Promise((resolve, reject) => {
+    const rows = [];
+
+    fs.createReadStream(filePath)
+      .pipe(
+        csv({
+          separator: ";",
+          mapHeaders: ({ header }) => header.toLowerCase(),
+        }),
+      )
+      .on("data", (row) => rows.push(row))
+      .on("end", () => resolve(rows))
+      .on("error", reject);
+  });
 }
 
 function magPuntenKrijgen(speler, inhaalDatum, kalender) {
@@ -189,6 +407,8 @@ function genereerRanglijstenPerSpeeldag() {
 
   datumsGesorteerd.forEach((datum) => {
     const dagUitslagen = uitslagenPerDatum[datum];
+    const bonusPerOntbrekendeSpeler =
+      kalender.find((item) => item.datum === datum)?.bonusPerOntbrekendeSpeler ?? 1;
 
     spelers.forEach((speler) => {
       speler.vorigeData = {
@@ -279,7 +499,7 @@ function genereerRanglijstenPerSpeeldag() {
           const byeId = `${datum}_${groep}_${naam}_bye_${verschil}`;
           const speler = spelers.find((s) => s.naam === naam);
           if (speler && !speler.matchen.some((m) => m.id === byeId)) {
-            speler.punten += verschil;
+            speler.punten += verschil * bonusPerOntbrekendeSpeler;
             
             // if (naam === "Ewoud" || naam === "Nico B") {
             //   console.log(
@@ -329,11 +549,6 @@ function updateBoete(naam, datum, hoeveelheid, boeteId, spelers) {
     return
   }
 
-  // if (!speler.boetes) speler.boetes = [];
-
-  const bestaatAl = speler.boetes.some((b) => b.id === boeteId);
-  if (bestaatAl) return;
-
   speler.boetes.push({
     id: boeteId,
     datum,
@@ -381,81 +596,74 @@ function updateHoogsteScores(scoreData, spelers) {
   });
 }
 
-const leesBoetes = () => {
-  return new Promise((resolve, reject) => {
-    const boetes = [];
-    fs.createReadStream(boetesPad)
-      .pipe(
-        csv({
-          separator: ";",
-          mapHeaders: ({ header }) => header.toLowerCase(),
-        }),
-      )
-      .on("data", (row) => {
-        row.datum = convertDate(row.datum);
-        row.hoeveelheid = parseInt(row.hoeveelheid, 10);
-        boetes.push(row);
-      })
-      .on("end", () => resolve(boetes))
-      .on("error", reject);
+async function run() {
+  const uitslagenRows = await readCsv(uitslagenPad);
+  uitslagenRows.forEach((row, index) => {
+    const rowNumber = index + 2;
+    uitslagen.push({
+      datum: convertDate(row.datum, uitslagenPad, rowNumber),
+      speler1: requireText(row.speler1, "speler1", uitslagenPad, rowNumber),
+      speler2: requireText(row.speler2, "speler2", uitslagenPad, rowNumber),
+      score1: parseInteger(row.score1, "score1", uitslagenPad, rowNumber),
+      score2: parseInteger(row.score2, "score2", uitslagenPad, rowNumber),
+      groep: row.groep?.trim() || null,
+    });
   });
-};
 
-const leesScores = () => {
-  return new Promise((resolve, reject) => {
-    const scores = [];
-    fs.createReadStream(scoresPad)
-      .pipe(
-        csv({
-          separator: ";",
-          mapHeaders: ({ header }) => header.toLowerCase(),
-        }),
-      )
-      .on("data", (row) => {
-        row.datum = convertDate(row.datum);
-        row.score = parseInt(row.score, 10);
-        row.hoeveelheid = parseInt(row.hoeveelheid, 10);
-        scores.push(row);
-      })
-      .on("end", () => resolve(scores))
-      .on("error", reject);
+  genereerRanglijstenPerSpeeldag();
+
+  const boetesRows = await readCsv(boetesPad);
+  boetesRows.forEach((row, index) => {
+    const rowNumber = index + 2;
+    const datum = convertDate(row.datum, boetesPad, rowNumber);
+    const speler = requireText(row.speler, "speler", boetesPad, rowNumber);
+    const hoeveelheid = parseInteger(
+      row.hoeveelheid,
+      "hoeveelheid",
+      boetesPad,
+      rowNumber,
+    );
+    const boeteId = `${datum}_${speler}_${rowNumber}`;
+    updateBoete(speler, datum, hoeveelheid, boeteId, spelers);
   });
-};
 
-fs.createReadStream(uitslagenPad)
-  .pipe(
-    csv({
-      separator: ";",
-      mapHeaders: ({ header }) => header.toLowerCase(),
-    }),
-  )
-  .on("data", (row) => {
-    row.datum = convertDate(row.datum);
-    row.score1 = parseInt(row.score1, 10);
-    row.score2 = parseInt(row.score2, 10);
-    row.groep = row.groep || null;
-    uitslagen.push(row);
-  })
-  .on("end", async () => {
-    try {
-      genereerRanglijstenPerSpeeldag();
+  const scoresRows = await readCsv(scoresPad);
+  const scores = scoresRows.map((row, index) => {
+    const rowNumber = index + 2;
+    const type = requireText(row.type, "type", scoresPad, rowNumber).toLowerCase();
 
-      const boetes = await leesBoetes();
-      boetes.forEach((b) => {
-        const boeteId = `${b.datum}_${b.speler}_${b.hoeveelheid}`;
-        updateBoete(b.speler, b.datum, b.hoeveelheid, boeteId, spelers);
-      });
-
-      const scores = await leesScores();
-      updateHoogsteScores(scores, spelers);
-
-      fs.writeFileSync(spelersPad, JSON.stringify(spelers, null, 2));
-      fs.writeFileSync(ranglijstenPad, JSON.stringify(ranglijsten, null, 2));
-
-      console.log(
-        "✔ spelers.json & ranglijsten.json bijgewerkt met uitslagen, boetes en scores",
+    if (type !== "worp" && type !== "uitworp") {
+      throw new Error(
+        `${scoresPad}, row ${rowNumber}: type must be "worp" or "uitworp".`,
       );
-    } catch (err) {
-      console.error("❌ Fout bij verwerken gegevens:", err);
     }
+
+    return {
+      datum: convertDate(row.datum, scoresPad, rowNumber),
+      speler: requireText(row.speler, "speler", scoresPad, rowNumber),
+      score: parseInteger(row.score, "score", scoresPad, rowNumber),
+      hoeveelheid: parseInteger(
+        row.hoeveelheid,
+        "hoeveelheid",
+        scoresPad,
+        rowNumber,
+      ),
+      type,
+    };
   });
+
+  updateHoogsteScores(scores, spelers);
+
+  fs.mkdirSync(outputDir, { recursive: true });
+  fs.writeFileSync(spelersPad, JSON.stringify(spelers, null, 2));
+  fs.writeFileSync(ranglijstenPad, JSON.stringify(ranglijsten, null, 2));
+
+  console.log(
+    `✔ ${season}: spelers.json en ranglijsten.json geschreven naar ${outputDir}`,
+  );
+}
+
+run().catch((error) => {
+  console.error(`❌ Fout bij verwerken seizoen ${season}:`, error.message);
+  process.exitCode = 1;
+});

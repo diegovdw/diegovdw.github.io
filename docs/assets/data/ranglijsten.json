@@ -173,5 +173,215 @@
         "punten": 1
       }
     ]
+  },
+  {
+    "datum": "2026-11-20",
+    "klassement": [
+      {
+        "naam": "Chris",
+        "positie": 1,
+        "punten": 19
+      },
+      {
+        "naam": "Diego",
+        "positie": 2,
+        "punten": 17
+      },
+      {
+        "naam": "Kurt",
+        "positie": 3,
+        "punten": 17
+      },
+      {
+        "naam": "Digo",
+        "positie": 4,
+        "punten": 15
+      },
+      {
+        "naam": "Dante",
+        "positie": 5,
+        "punten": 14
+      },
+      {
+        "naam": "Hannek",
+        "positie": 6,
+        "punten": 14
+      },
+      {
+        "naam": "Nico D",
+        "positie": 7,
+        "punten": 14
+      },
+      {
+        "naam": "Dylan",
+        "positie": 8,
+        "punten": 14
+      },
+      {
+        "naam": "Kenji",
+        "positie": 9,
+        "punten": 13
+      },
+      {
+        "naam": "Kristof M",
+        "positie": 10,
+        "punten": 12
+      },
+      {
+        "naam": "Bjorn",
+        "positie": 11,
+        "punten": 10
+      },
+      {
+        "naam": "Ewoud",
+        "positie": 12,
+        "punten": 9
+      },
+      {
+        "naam": "Michiel",
+        "positie": 13,
+        "punten": 8
+      },
+      {
+        "naam": "Philippe",
+        "positie": 14,
+        "punten": 8
+      },
+      {
+        "naam": "Mutten",
+        "positie": 15,
+        "punten": 8
+      },
+      {
+        "naam": "Milan",
+        "positie": 16,
+        "punten": 7
+      },
+      {
+        "naam": "Kristof T",
+        "positie": 17,
+        "punten": 6
+      },
+      {
+        "naam": "Jari",
+        "positie": 18,
+        "punten": 6
+      },
+      {
+        "naam": "Dave",
+        "positie": 19,
+        "punten": 3
+      }
+    ]
+  },
+  {
+    "datum": "2026-12-16",
+    "klassement": [
+      {
+        "naam": "Diego",
+        "positie": 1,
+        "punten": 24
+      },
+      {
+        "naam": "Chris",
+        "positie": 2,
+        "punten": 24
+      },
+      {
+        "naam": "Dylan",
+        "positie": 3,
+        "punten": 22
+      },
+      {
+        "naam": "Kenji",
+        "positie": 4,
+        "punten": 21
+      },
+      {
+        "naam": "Digo",
+        "positie": 5,
+        "punten": 19
+      },
+      {
+        "naam": "Nico D",
+        "positie": 6,
+        "punten": 19
+      },
+      {
+        "naam": "Kurt",
+        "positie": 7,
+        "punten": 18
+      },
+      {
+        "naam": "Dante",
+        "positie": 8,
+        "punten": 17
+      },
+      {
+        "naam": "Bjorn",
+        "positie": 9,
+        "punten": 17
+      },
+      {
+        "naam": "Philippe",
+        "positie": 10,
+        "punten": 16
+      },
+      {
+        "naam": "Hannek",
+        "positie": 11,
+        "punten": 14
+      },
+      {
+        "naam": "Mutten",
+        "positie": 12,
+        "punten": 14
+      },
+      {
+        "naam": "Kristof M",
+        "positie": 13,
+        "punten": 12
+      },
+      {
+        "naam": "Milan",
+        "positie": 14,
+        "punten": 12
+      },
+      {
+        "naam": "Kristof T",
+        "positie": 15,
+        "punten": 11
+      },
+      {
+        "naam": "Jari",
+        "positie": 16,
+        "punten": 11
+      },
+      {
+        "naam": "Michiel",
+        "positie": 17,
+        "punten": 10
+      },
+      {
+        "naam": "Ewoud",
+        "positie": 18,
+        "punten": 10
+      },
+      {
+        "naam": "Nico B",
+        "positie": 19,
+        "punten": 6
+      },
+      {
+        "naam": "Cissen",
+        "positie": 20,
+        "punten": 5
+      },
+      {
+        "naam": "Dave",
+        "positie": 21,
+        "punten": 4
+      }
+    ]
   }
 ]
