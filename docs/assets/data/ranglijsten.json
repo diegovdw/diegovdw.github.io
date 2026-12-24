@@ -275,7 +275,7 @@
     ]
   },
   {
-    "datum": "2026-12-16",
+    "datum": "2026-12-18",
     "klassement": [
       {
         "naam": "Diego",
@@ -350,7 +350,7 @@
       {
         "naam": "Kristof T",
         "positie": 15,
-        "punten": 11
+        "punten": 12
       },
       {
         "naam": "Jari",
@@ -370,17 +370,17 @@
       {
         "naam": "Nico B",
         "positie": 19,
-        "punten": 6
+        "punten": 7
       },
       {
         "naam": "Cissen",
         "positie": 20,
-        "punten": 5
+        "punten": 6
       },
       {
         "naam": "Dave",
         "positie": 21,
-        "punten": 4
+        "punten": 5
       }
     ]
   }

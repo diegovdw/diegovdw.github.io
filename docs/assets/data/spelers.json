@@ -99,8 +99,8 @@
         "puntenTellen": true
       },
       {
-        "id": "2026-12-16_Dante_vs_Nico D_0-2",
-        "datum": "2026-12-16",
+        "id": "2026-12-18_Dante_vs_Nico D_0-2",
+        "datum": "2026-12-18",
         "thuis": "Dante",
         "uit": "Nico D",
         "uitslag": "0-2",
@@ -108,8 +108,8 @@
         "puntenTellen": true
       },
       {
-        "id": "2026-12-16_Ewoud_vs_Dante_0-2",
-        "datum": "2026-12-16",
+        "id": "2026-12-18_Ewoud_vs_Dante_0-2",
+        "datum": "2026-12-18",
         "thuis": "Ewoud",
         "uit": "Dante",
         "uitslag": "0-2",
@@ -117,8 +117,8 @@
         "puntenTellen": true
       },
       {
-        "id": "2026-12-16_Bjorn_vs_Dante_2-1",
-        "datum": "2026-12-16",
+        "id": "2026-12-18_Bjorn_vs_Dante_2-1",
+        "datum": "2026-12-18",
         "thuis": "Bjorn",
         "uit": "Dante",
         "uitslag": "2-1",
@@ -126,8 +126,8 @@
         "puntenTellen": true
       },
       {
-        "id": "2026-12-16_Kenji_vs_Dante_2-0",
-        "datum": "2026-12-16",
+        "id": "2026-12-18_Kenji_vs_Dante_2-0",
+        "datum": "2026-12-18",
         "thuis": "Kenji",
         "uit": "Dante",
         "uitslag": "2-0",
@@ -152,8 +152,8 @@
         "hoeveelheid": 4
       },
       {
-        "id": "2026-12-16_Dante_44",
-        "datum": "2026-12-16",
+        "id": "2026-12-18_Dante_44",
+        "datum": "2026-12-18",
         "hoeveelheid": 2
       }
     ],
@@ -196,7 +196,7 @@
     "verloren": 13,
     "legsPlus": 1,
     "legsMin": 26,
-    "punten": 4,
+    "punten": 5,
     "matchen": [
       {
         "id": "2026-09-18_Dante_vs_Dave_2-0",
@@ -289,8 +289,8 @@
         "puntenTellen": true
       },
       {
-        "id": "2026-12-16_Kristof T_vs_Dave_2-0",
-        "datum": "2026-12-16",
+        "id": "2026-12-18_Kristof T_vs_Dave_2-0",
+        "datum": "2026-12-18",
         "thuis": "Kristof T",
         "uit": "Dave",
         "uitslag": "2-0",
@@ -298,8 +298,8 @@
         "puntenTellen": true
       },
       {
-        "id": "2026-12-16_Dave_vs_Nico B_0-2",
-        "datum": "2026-12-16",
+        "id": "2026-12-18_Dave_vs_Nico B_0-2",
+        "datum": "2026-12-18",
         "thuis": "Dave",
         "uit": "Nico B",
         "uitslag": "0-2",
@@ -307,8 +307,8 @@
         "puntenTellen": true
       },
       {
-        "id": "2026-12-16_Cissen_vs_Dave_2-0",
-        "datum": "2026-12-16",
+        "id": "2026-12-18_Cissen_vs_Dave_2-0",
+        "datum": "2026-12-18",
         "thuis": "Cissen",
         "uit": "Dave",
         "uitslag": "2-0",
@@ -333,8 +333,8 @@
         "hoeveelheid": 3
       },
       {
-        "id": "2026-12-16_Dave_52",
-        "datum": "2026-12-16",
+        "id": "2026-12-18_Dave_52",
+        "datum": "2026-12-18",
         "hoeveelheid": 1
       }
     ],
@@ -458,8 +458,8 @@
         "puntenTellen": true
       },
       {
-        "id": "2026-12-16_Kurt_vs_Digo_1-2",
-        "datum": "2026-12-16",
+        "id": "2026-12-18_Kurt_vs_Digo_1-2",
+        "datum": "2026-12-18",
         "thuis": "Kurt",
         "uit": "Digo",
         "uitslag": "1-2",
@@ -467,8 +467,8 @@
         "puntenTellen": true
       },
       {
-        "id": "2026-12-16_Digo_vs_Chris_1-2",
-        "datum": "2026-12-16",
+        "id": "2026-12-18_Digo_vs_Chris_1-2",
+        "datum": "2026-12-18",
         "thuis": "Digo",
         "uit": "Chris",
         "uitslag": "1-2",
@@ -476,8 +476,8 @@
         "puntenTellen": true
       },
       {
-        "id": "2026-12-16_Digo_vs_Dylan_1-2",
-        "datum": "2026-12-16",
+        "id": "2026-12-18_Digo_vs_Dylan_1-2",
+        "datum": "2026-12-18",
         "thuis": "Digo",
         "uit": "Dylan",
         "uitslag": "1-2",
@@ -485,8 +485,8 @@
         "puntenTellen": true
       },
       {
-        "id": "2026-12-16_Diego_vs_Digo_2-0",
-        "datum": "2026-12-16",
+        "id": "2026-12-18_Diego_vs_Digo_2-0",
+        "datum": "2026-12-18",
         "thuis": "Diego",
         "uit": "Digo",
         "uitslag": "2-0",
@@ -511,8 +511,8 @@
         "hoeveelheid": 4
       },
       {
-        "id": "2026-12-16_Digo_40",
-        "datum": "2026-12-16",
+        "id": "2026-12-18_Digo_40",
+        "datum": "2026-12-18",
         "hoeveelheid": 3
       }
     ],
@@ -523,22 +523,22 @@
         "hoeveelheid": 1
       },
       {
-        "datum": "2026-12-16",
+        "datum": "2026-12-18",
         "score": 120,
         "hoeveelheid": 1
       },
       {
-        "datum": "2026-12-16",
+        "datum": "2026-12-18",
         "score": 140,
         "hoeveelheid": 1
       },
       {
-        "datum": "2026-12-16",
+        "datum": "2026-12-18",
         "score": 105,
         "hoeveelheid": 1
       },
       {
-        "datum": "2026-12-16",
+        "datum": "2026-12-18",
         "score": 116,
         "hoeveelheid": 1
       }
@@ -653,8 +653,8 @@
         "puntenTellen": true
       },
       {
-        "id": "2026-12-16_Michiel_vs_Milan_0-2",
-        "datum": "2026-12-16",
+        "id": "2026-12-18_Michiel_vs_Milan_0-2",
+        "datum": "2026-12-18",
         "thuis": "Michiel",
         "uit": "Milan",
         "uitslag": "0-2",
@@ -662,8 +662,8 @@
         "puntenTellen": true
       },
       {
-        "id": "2026-12-16_Mutten_vs_Michiel_2-0",
-        "datum": "2026-12-16",
+        "id": "2026-12-18_Mutten_vs_Michiel_2-0",
+        "datum": "2026-12-18",
         "thuis": "Mutten",
         "uit": "Michiel",
         "uitslag": "2-0",
@@ -671,8 +671,8 @@
         "puntenTellen": true
       },
       {
-        "id": "2026-12-16_Michiel_vs_Philippe_1-2",
-        "datum": "2026-12-16",
+        "id": "2026-12-18_Michiel_vs_Philippe_1-2",
+        "datum": "2026-12-18",
         "thuis": "Michiel",
         "uit": "Philippe",
         "uitslag": "1-2",
@@ -680,8 +680,8 @@
         "puntenTellen": true
       },
       {
-        "id": "2026-12-16_Jari_vs_Michiel_2-1",
-        "datum": "2026-12-16",
+        "id": "2026-12-18_Jari_vs_Michiel_2-1",
+        "datum": "2026-12-18",
         "thuis": "Jari",
         "uit": "Michiel",
         "uitslag": "2-1",
@@ -706,15 +706,15 @@
         "hoeveelheid": 2
       },
       {
-        "id": "2026-12-16_Michiel_45",
-        "datum": "2026-12-16",
+        "id": "2026-12-18_Michiel_45",
+        "datum": "2026-12-18",
         "hoeveelheid": 4
       }
     ],
     "hoogsteWorpen": [],
     "hoogsteUitworpen": [
       {
-        "datum": "2026-12-16",
+        "datum": "2026-12-18",
         "score": 67,
         "hoeveelheid": 1
       }
@@ -837,8 +837,8 @@
         "puntenTellen": true
       },
       {
-        "id": "2026-12-16_Chris_vs_Diego_0-2",
-        "datum": "2026-12-16",
+        "id": "2026-12-18_Chris_vs_Diego_0-2",
+        "datum": "2026-12-18",
         "thuis": "Chris",
         "uit": "Diego",
         "uitslag": "0-2",
@@ -846,8 +846,8 @@
         "puntenTellen": true
       },
       {
-        "id": "2026-12-16_Diego_vs_Kurt_2-0",
-        "datum": "2026-12-16",
+        "id": "2026-12-18_Diego_vs_Kurt_2-0",
+        "datum": "2026-12-18",
         "thuis": "Diego",
         "uit": "Kurt",
         "uitslag": "2-0",
@@ -855,8 +855,8 @@
         "puntenTellen": true
       },
       {
-        "id": "2026-12-16_Diego_vs_Dylan_1-2",
-        "datum": "2026-12-16",
+        "id": "2026-12-18_Diego_vs_Dylan_1-2",
+        "datum": "2026-12-18",
         "thuis": "Diego",
         "uit": "Dylan",
         "uitslag": "1-2",
@@ -864,8 +864,8 @@
         "puntenTellen": true
       },
       {
-        "id": "2026-12-16_Diego_vs_Digo_2-0",
-        "datum": "2026-12-16",
+        "id": "2026-12-18_Diego_vs_Digo_2-0",
+        "datum": "2026-12-18",
         "thuis": "Diego",
         "uit": "Digo",
         "uitslag": "2-0",
@@ -907,7 +907,7 @@
         "hoeveelheid": 1
       },
       {
-        "datum": "2026-12-16",
+        "datum": "2026-12-18",
         "score": 140,
         "hoeveelheid": 3
       }
@@ -1181,8 +1181,8 @@
         "puntenTellen": true
       },
       {
-        "id": "2026-12-16_Chris_vs_Diego_0-2",
-        "datum": "2026-12-16",
+        "id": "2026-12-18_Chris_vs_Diego_0-2",
+        "datum": "2026-12-18",
         "thuis": "Chris",
         "uit": "Diego",
         "uitslag": "0-2",
@@ -1190,8 +1190,8 @@
         "puntenTellen": true
       },
       {
-        "id": "2026-12-16_Dylan_vs_Chris_2-1",
-        "datum": "2026-12-16",
+        "id": "2026-12-18_Dylan_vs_Chris_2-1",
+        "datum": "2026-12-18",
         "thuis": "Dylan",
         "uit": "Chris",
         "uitslag": "2-1",
@@ -1199,8 +1199,8 @@
         "puntenTellen": true
       },
       {
-        "id": "2026-12-16_Digo_vs_Chris_1-2",
-        "datum": "2026-12-16",
+        "id": "2026-12-18_Digo_vs_Chris_1-2",
+        "datum": "2026-12-18",
         "thuis": "Digo",
         "uit": "Chris",
         "uitslag": "1-2",
@@ -1208,8 +1208,8 @@
         "puntenTellen": true
       },
       {
-        "id": "2026-12-16_Kurt_vs_Chris_0-2",
-        "datum": "2026-12-16",
+        "id": "2026-12-18_Kurt_vs_Chris_0-2",
+        "datum": "2026-12-18",
         "thuis": "Kurt",
         "uit": "Chris",
         "uitslag": "0-2",
@@ -1224,8 +1224,8 @@
         "hoeveelheid": 1
       },
       {
-        "id": "2026-12-16_Chris_38",
-        "datum": "2026-12-16",
+        "id": "2026-12-18_Chris_38",
+        "datum": "2026-12-18",
         "hoeveelheid": 2
       }
     ],
@@ -1266,7 +1266,7 @@
         "hoeveelheid": 1
       },
       {
-        "datum": "2026-12-16",
+        "datum": "2026-12-18",
         "score": 140,
         "hoeveelheid": 1
       }
@@ -1375,8 +1375,8 @@
         "puntenTellen": true
       },
       {
-        "id": "2026-12-16_Michiel_vs_Milan_0-2",
-        "datum": "2026-12-16",
+        "id": "2026-12-18_Michiel_vs_Milan_0-2",
+        "datum": "2026-12-18",
         "thuis": "Michiel",
         "uit": "Milan",
         "uitslag": "0-2",
@@ -1384,8 +1384,8 @@
         "puntenTellen": true
       },
       {
-        "id": "2026-12-16_Milan_vs_Philippe_1-2",
-        "datum": "2026-12-16",
+        "id": "2026-12-18_Milan_vs_Philippe_1-2",
+        "datum": "2026-12-18",
         "thuis": "Milan",
         "uit": "Philippe",
         "uitslag": "1-2",
@@ -1393,8 +1393,8 @@
         "puntenTellen": true
       },
       {
-        "id": "2026-12-16_Milan_vs_Jari_1-2",
-        "datum": "2026-12-16",
+        "id": "2026-12-18_Milan_vs_Jari_1-2",
+        "datum": "2026-12-18",
         "thuis": "Milan",
         "uit": "Jari",
         "uitslag": "1-2",
@@ -1402,8 +1402,8 @@
         "puntenTellen": true
       },
       {
-        "id": "2026-12-16_Mutten_vs_Milan_2-1",
-        "datum": "2026-12-16",
+        "id": "2026-12-18_Mutten_vs_Milan_2-1",
+        "datum": "2026-12-18",
         "thuis": "Mutten",
         "uit": "Milan",
         "uitslag": "2-1",
@@ -1418,8 +1418,8 @@
         "hoeveelheid": 2
       },
       {
-        "id": "2026-12-16_Milan_46",
-        "datum": "2026-12-16",
+        "id": "2026-12-18_Milan_46",
+        "datum": "2026-12-18",
         "hoeveelheid": 5
       }
     ],
@@ -1435,7 +1435,7 @@
         "hoeveelheid": 1
       },
       {
-        "datum": "2026-12-16",
+        "datum": "2026-12-18",
         "score": 128,
         "hoeveelheid": 1
       }
@@ -1559,8 +1559,8 @@
         "puntenTellen": true
       },
       {
-        "id": "2026-12-16_Kurt_vs_Digo_1-2",
-        "datum": "2026-12-16",
+        "id": "2026-12-18_Kurt_vs_Digo_1-2",
+        "datum": "2026-12-18",
         "thuis": "Kurt",
         "uit": "Digo",
         "uitslag": "1-2",
@@ -1568,8 +1568,8 @@
         "puntenTellen": true
       },
       {
-        "id": "2026-12-16_Diego_vs_Kurt_2-0",
-        "datum": "2026-12-16",
+        "id": "2026-12-18_Diego_vs_Kurt_2-0",
+        "datum": "2026-12-18",
         "thuis": "Diego",
         "uit": "Kurt",
         "uitslag": "2-0",
@@ -1577,8 +1577,8 @@
         "puntenTellen": true
       },
       {
-        "id": "2026-12-16_Kurt_vs_Chris_0-2",
-        "datum": "2026-12-16",
+        "id": "2026-12-18_Kurt_vs_Chris_0-2",
+        "datum": "2026-12-18",
         "thuis": "Kurt",
         "uit": "Chris",
         "uitslag": "0-2",
@@ -1586,8 +1586,8 @@
         "puntenTellen": true
       },
       {
-        "id": "2026-12-16_Dylan_vs_Kurt_2-0",
-        "datum": "2026-12-16",
+        "id": "2026-12-18_Dylan_vs_Kurt_2-0",
+        "datum": "2026-12-18",
         "thuis": "Dylan",
         "uit": "Kurt",
         "uitslag": "2-0",
@@ -1607,8 +1607,8 @@
         "hoeveelheid": 3
       },
       {
-        "id": "2026-12-16_Kurt_39",
-        "datum": "2026-12-16",
+        "id": "2026-12-18_Kurt_39",
+        "datum": "2026-12-18",
         "hoeveelheid": 4
       }
     ],
@@ -1634,7 +1634,7 @@
         "hoeveelheid": 1
       },
       {
-        "datum": "2026-12-16",
+        "datum": "2026-12-18",
         "score": 135,
         "hoeveelheid": 1
       }
@@ -1733,8 +1733,8 @@
         "puntenTellen": true
       },
       {
-        "id": "2026-12-16_Philippe_vs_Mutten_2-0",
-        "datum": "2026-12-16",
+        "id": "2026-12-18_Philippe_vs_Mutten_2-0",
+        "datum": "2026-12-18",
         "thuis": "Philippe",
         "uit": "Mutten",
         "uitslag": "2-0",
@@ -1742,8 +1742,8 @@
         "puntenTellen": true
       },
       {
-        "id": "2026-12-16_Jari_vs_Philippe_0-2",
-        "datum": "2026-12-16",
+        "id": "2026-12-18_Jari_vs_Philippe_0-2",
+        "datum": "2026-12-18",
         "thuis": "Jari",
         "uit": "Philippe",
         "uitslag": "0-2",
@@ -1751,8 +1751,8 @@
         "puntenTellen": true
       },
       {
-        "id": "2026-12-16_Milan_vs_Philippe_1-2",
-        "datum": "2026-12-16",
+        "id": "2026-12-18_Milan_vs_Philippe_1-2",
+        "datum": "2026-12-18",
         "thuis": "Milan",
         "uit": "Philippe",
         "uitslag": "1-2",
@@ -1760,8 +1760,8 @@
         "puntenTellen": true
       },
       {
-        "id": "2026-12-16_Michiel_vs_Philippe_1-2",
-        "datum": "2026-12-16",
+        "id": "2026-12-18_Michiel_vs_Philippe_1-2",
+        "datum": "2026-12-18",
         "thuis": "Michiel",
         "uit": "Philippe",
         "uitslag": "1-2",
@@ -1771,8 +1771,8 @@
     ],
     "boetes": [
       {
-        "id": "2026-12-16_Philippe_47",
-        "datum": "2026-12-16",
+        "id": "2026-12-18_Philippe_47",
+        "datum": "2026-12-18",
         "hoeveelheid": 1
       }
     ],
@@ -1788,14 +1788,14 @@
         "hoeveelheid": 1
       },
       {
-        "datum": "2026-12-16",
+        "datum": "2026-12-18",
         "score": 116,
         "hoeveelheid": 1
       }
     ],
     "hoogsteUitworpen": [
       {
-        "datum": "2026-12-16",
+        "datum": "2026-12-18",
         "score": 112,
         "hoeveelheid": 2
       }
@@ -1975,7 +1975,7 @@
     "verloren": 6,
     "legsPlus": 10,
     "legsMin": 13,
-    "punten": 11,
+    "punten": 12,
     "matchen": [
       {
         "id": "2026-09-18_Hannek_vs_Kristof T_2-0",
@@ -2041,8 +2041,8 @@
         "puntenTellen": true
       },
       {
-        "id": "2026-12-16_Kristof T_vs_Dave_2-0",
-        "datum": "2026-12-16",
+        "id": "2026-12-18_Kristof T_vs_Dave_2-0",
+        "datum": "2026-12-18",
         "thuis": "Kristof T",
         "uit": "Dave",
         "uitslag": "2-0",
@@ -2050,8 +2050,8 @@
         "puntenTellen": true
       },
       {
-        "id": "2026-12-16_Kristof T_vs_Cissen_0-2",
-        "datum": "2026-12-16",
+        "id": "2026-12-18_Kristof T_vs_Cissen_0-2",
+        "datum": "2026-12-18",
         "thuis": "Kristof T",
         "uit": "Cissen",
         "uitslag": "0-2",
@@ -2059,8 +2059,8 @@
         "puntenTellen": true
       },
       {
-        "id": "2026-12-16_Nico B_vs_Kristof T_1-2",
-        "datum": "2026-12-16",
+        "id": "2026-12-18_Nico B_vs_Kristof T_1-2",
+        "datum": "2026-12-18",
         "thuis": "Nico B",
         "uit": "Kristof T",
         "uitslag": "1-2",
@@ -2087,7 +2087,7 @@
         "hoeveelheid": 1
       },
       {
-        "datum": "2026-12-16",
+        "datum": "2026-12-18",
         "score": 123,
         "hoeveelheid": 1
       }
@@ -2202,8 +2202,8 @@
         "puntenTellen": true
       },
       {
-        "id": "2026-12-16_Dante_vs_Nico D_0-2",
-        "datum": "2026-12-16",
+        "id": "2026-12-18_Dante_vs_Nico D_0-2",
+        "datum": "2026-12-18",
         "thuis": "Dante",
         "uit": "Nico D",
         "uitslag": "0-2",
@@ -2211,8 +2211,8 @@
         "puntenTellen": true
       },
       {
-        "id": "2026-12-16_Nico D_vs_Kenji_0-2",
-        "datum": "2026-12-16",
+        "id": "2026-12-18_Nico D_vs_Kenji_0-2",
+        "datum": "2026-12-18",
         "thuis": "Nico D",
         "uit": "Kenji",
         "uitslag": "0-2",
@@ -2220,8 +2220,8 @@
         "puntenTellen": true
       },
       {
-        "id": "2026-12-16_Nico D_vs_Ewoud_2-1",
-        "datum": "2026-12-16",
+        "id": "2026-12-18_Nico D_vs_Ewoud_2-1",
+        "datum": "2026-12-18",
         "thuis": "Nico D",
         "uit": "Ewoud",
         "uitslag": "2-1",
@@ -2229,8 +2229,8 @@
         "puntenTellen": true
       },
       {
-        "id": "2026-12-16_Nico D_vs_Bjorn_1-2",
-        "datum": "2026-12-16",
+        "id": "2026-12-18_Nico D_vs_Bjorn_1-2",
+        "datum": "2026-12-18",
         "thuis": "Nico D",
         "uit": "Bjorn",
         "uitslag": "1-2",
@@ -2255,8 +2255,8 @@
         "hoeveelheid": 1
       },
       {
-        "id": "2026-12-16_Nico D_42",
-        "datum": "2026-12-16",
+        "id": "2026-12-18_Nico D_42",
+        "datum": "2026-12-18",
         "hoeveelheid": 4
       }
     ],
@@ -2277,7 +2277,7 @@
         "hoeveelheid": 1
       },
       {
-        "datum": "2026-12-16",
+        "datum": "2026-12-18",
         "score": 121,
         "hoeveelheid": 1
       }
@@ -2376,8 +2376,8 @@
         "puntenTellen": true
       },
       {
-        "id": "2026-12-16_Kenji_vs_Bjorn_2-1",
-        "datum": "2026-12-16",
+        "id": "2026-12-18_Kenji_vs_Bjorn_2-1",
+        "datum": "2026-12-18",
         "thuis": "Kenji",
         "uit": "Bjorn",
         "uitslag": "2-1",
@@ -2385,8 +2385,8 @@
         "puntenTellen": true
       },
       {
-        "id": "2026-12-16_Nico D_vs_Kenji_0-2",
-        "datum": "2026-12-16",
+        "id": "2026-12-18_Nico D_vs_Kenji_0-2",
+        "datum": "2026-12-18",
         "thuis": "Nico D",
         "uit": "Kenji",
         "uitslag": "0-2",
@@ -2394,8 +2394,8 @@
         "puntenTellen": true
       },
       {
-        "id": "2026-12-16_Kenji_vs_Dante_2-0",
-        "datum": "2026-12-16",
+        "id": "2026-12-18_Kenji_vs_Dante_2-0",
+        "datum": "2026-12-18",
         "thuis": "Kenji",
         "uit": "Dante",
         "uitslag": "2-0",
@@ -2403,8 +2403,8 @@
         "puntenTellen": true
       },
       {
-        "id": "2026-12-16_Ewoud_vs_Kenji_0-2",
-        "datum": "2026-12-16",
+        "id": "2026-12-18_Ewoud_vs_Kenji_0-2",
+        "datum": "2026-12-18",
         "thuis": "Ewoud",
         "uit": "Kenji",
         "uitslag": "0-2",
@@ -2436,7 +2436,7 @@
         "hoeveelheid": 1
       },
       {
-        "datum": "2026-12-16",
+        "datum": "2026-12-18",
         "score": 140,
         "hoeveelheid": 1
       }
@@ -2551,8 +2551,8 @@
         "puntenTellen": true
       },
       {
-        "id": "2026-12-16_Ewoud_vs_Dante_0-2",
-        "datum": "2026-12-16",
+        "id": "2026-12-18_Ewoud_vs_Dante_0-2",
+        "datum": "2026-12-18",
         "thuis": "Ewoud",
         "uit": "Dante",
         "uitslag": "0-2",
@@ -2560,8 +2560,8 @@
         "puntenTellen": true
       },
       {
-        "id": "2026-12-16_Nico D_vs_Ewoud_2-1",
-        "datum": "2026-12-16",
+        "id": "2026-12-18_Nico D_vs_Ewoud_2-1",
+        "datum": "2026-12-18",
         "thuis": "Nico D",
         "uit": "Ewoud",
         "uitslag": "2-1",
@@ -2569,8 +2569,8 @@
         "puntenTellen": true
       },
       {
-        "id": "2026-12-16_Bjorn_vs_Ewoud_2-0",
-        "datum": "2026-12-16",
+        "id": "2026-12-18_Bjorn_vs_Ewoud_2-0",
+        "datum": "2026-12-18",
         "thuis": "Bjorn",
         "uit": "Ewoud",
         "uitslag": "2-0",
@@ -2578,8 +2578,8 @@
         "puntenTellen": true
       },
       {
-        "id": "2026-12-16_Ewoud_vs_Kenji_0-2",
-        "datum": "2026-12-16",
+        "id": "2026-12-18_Ewoud_vs_Kenji_0-2",
+        "datum": "2026-12-18",
         "thuis": "Ewoud",
         "uit": "Kenji",
         "uitslag": "0-2",
@@ -2604,8 +2604,8 @@
         "hoeveelheid": 4
       },
       {
-        "id": "2026-12-16_Ewoud_41",
-        "datum": "2026-12-16",
+        "id": "2026-12-18_Ewoud_41",
+        "datum": "2026-12-18",
         "hoeveelheid": 5
       }
     ],
@@ -2621,7 +2621,7 @@
         "hoeveelheid": 1
       },
       {
-        "datum": "2026-12-16",
+        "datum": "2026-12-18",
         "score": 140,
         "hoeveelheid": 1
       }
@@ -2706,8 +2706,8 @@
         "puntenTellen": true
       },
       {
-        "id": "2026-12-16_Kenji_vs_Bjorn_2-1",
-        "datum": "2026-12-16",
+        "id": "2026-12-18_Kenji_vs_Bjorn_2-1",
+        "datum": "2026-12-18",
         "thuis": "Kenji",
         "uit": "Bjorn",
         "uitslag": "2-1",
@@ -2715,8 +2715,8 @@
         "puntenTellen": true
       },
       {
-        "id": "2026-12-16_Bjorn_vs_Dante_2-1",
-        "datum": "2026-12-16",
+        "id": "2026-12-18_Bjorn_vs_Dante_2-1",
+        "datum": "2026-12-18",
         "thuis": "Bjorn",
         "uit": "Dante",
         "uitslag": "2-1",
@@ -2724,8 +2724,8 @@
         "puntenTellen": true
       },
       {
-        "id": "2026-12-16_Bjorn_vs_Ewoud_2-0",
-        "datum": "2026-12-16",
+        "id": "2026-12-18_Bjorn_vs_Ewoud_2-0",
+        "datum": "2026-12-18",
         "thuis": "Bjorn",
         "uit": "Ewoud",
         "uitslag": "2-0",
@@ -2733,8 +2733,8 @@
         "puntenTellen": true
       },
       {
-        "id": "2026-12-16_Nico D_vs_Bjorn_1-2",
-        "datum": "2026-12-16",
+        "id": "2026-12-18_Nico D_vs_Bjorn_1-2",
+        "datum": "2026-12-18",
         "thuis": "Nico D",
         "uit": "Bjorn",
         "uitslag": "1-2",
@@ -2754,8 +2754,8 @@
         "hoeveelheid": 4
       },
       {
-        "id": "2026-12-16_Bjorn_43",
-        "datum": "2026-12-16",
+        "id": "2026-12-18_Bjorn_43",
+        "datum": "2026-12-18",
         "hoeveelheid": 2
       }
     ],
@@ -2771,14 +2771,14 @@
         "hoeveelheid": 4
       },
       {
-        "datum": "2026-12-16",
+        "datum": "2026-12-18",
         "score": 180,
         "hoeveelheid": 1
       }
     ],
     "hoogsteUitworpen": [
       {
-        "datum": "2026-12-16",
+        "datum": "2026-12-18",
         "score": 66,
         "hoeveelheid": 1
       }
@@ -2856,8 +2856,8 @@
         "puntenTellen": true
       },
       {
-        "id": "2026-12-16_Dylan_vs_Chris_2-1",
-        "datum": "2026-12-16",
+        "id": "2026-12-18_Dylan_vs_Chris_2-1",
+        "datum": "2026-12-18",
         "thuis": "Dylan",
         "uit": "Chris",
         "uitslag": "2-1",
@@ -2865,8 +2865,8 @@
         "puntenTellen": true
       },
       {
-        "id": "2026-12-16_Diego_vs_Dylan_1-2",
-        "datum": "2026-12-16",
+        "id": "2026-12-18_Diego_vs_Dylan_1-2",
+        "datum": "2026-12-18",
         "thuis": "Diego",
         "uit": "Dylan",
         "uitslag": "1-2",
@@ -2874,8 +2874,8 @@
         "puntenTellen": true
       },
       {
-        "id": "2026-12-16_Digo_vs_Dylan_1-2",
-        "datum": "2026-12-16",
+        "id": "2026-12-18_Digo_vs_Dylan_1-2",
+        "datum": "2026-12-18",
         "thuis": "Digo",
         "uit": "Dylan",
         "uitslag": "1-2",
@@ -2883,8 +2883,8 @@
         "puntenTellen": true
       },
       {
-        "id": "2026-12-16_Dylan_vs_Kurt_2-0",
-        "datum": "2026-12-16",
+        "id": "2026-12-18_Dylan_vs_Kurt_2-0",
+        "datum": "2026-12-18",
         "thuis": "Dylan",
         "uit": "Kurt",
         "uitslag": "2-0",
@@ -2911,14 +2911,14 @@
         "hoeveelheid": 1
       },
       {
-        "datum": "2026-12-16",
+        "datum": "2026-12-18",
         "score": 125,
         "hoeveelheid": 2
       }
     ],
     "hoogsteUitworpen": [
       {
-        "datum": "2026-12-16",
+        "datum": "2026-12-18",
         "score": 70,
         "hoeveelheid": 1
       }
@@ -2996,8 +2996,8 @@
         "puntenTellen": true
       },
       {
-        "id": "2026-12-16_Jari_vs_Philippe_0-2",
-        "datum": "2026-12-16",
+        "id": "2026-12-18_Jari_vs_Philippe_0-2",
+        "datum": "2026-12-18",
         "thuis": "Jari",
         "uit": "Philippe",
         "uitslag": "0-2",
@@ -3005,8 +3005,8 @@
         "puntenTellen": true
       },
       {
-        "id": "2026-12-16_Mutten_vs_Jari_2-1",
-        "datum": "2026-12-16",
+        "id": "2026-12-18_Mutten_vs_Jari_2-1",
+        "datum": "2026-12-18",
         "thuis": "Mutten",
         "uit": "Jari",
         "uitslag": "2-1",
@@ -3014,8 +3014,8 @@
         "puntenTellen": true
       },
       {
-        "id": "2026-12-16_Milan_vs_Jari_1-2",
-        "datum": "2026-12-16",
+        "id": "2026-12-18_Milan_vs_Jari_1-2",
+        "datum": "2026-12-18",
         "thuis": "Milan",
         "uit": "Jari",
         "uitslag": "1-2",
@@ -3023,8 +3023,8 @@
         "puntenTellen": true
       },
       {
-        "id": "2026-12-16_Jari_vs_Michiel_2-1",
-        "datum": "2026-12-16",
+        "id": "2026-12-18_Jari_vs_Michiel_2-1",
+        "datum": "2026-12-18",
         "thuis": "Jari",
         "uit": "Michiel",
         "uitslag": "2-1",
@@ -3044,21 +3044,21 @@
         "hoeveelheid": 1
       },
       {
-        "id": "2026-12-16_Jari_49",
-        "datum": "2026-12-16",
+        "id": "2026-12-18_Jari_49",
+        "datum": "2026-12-18",
         "hoeveelheid": 1
       }
     ],
     "hoogsteWorpen": [
       {
-        "datum": "2026-12-16",
+        "datum": "2026-12-18",
         "score": 125,
         "hoeveelheid": 1
       }
     ],
     "hoogsteUitworpen": [
       {
-        "datum": "2026-12-16",
+        "datum": "2026-12-18",
         "score": 60,
         "hoeveelheid": 1
       }
@@ -3109,8 +3109,8 @@
         "puntenTellen": true
       },
       {
-        "id": "2026-12-16_Philippe_vs_Mutten_2-0",
-        "datum": "2026-12-16",
+        "id": "2026-12-18_Philippe_vs_Mutten_2-0",
+        "datum": "2026-12-18",
         "thuis": "Philippe",
         "uit": "Mutten",
         "uitslag": "2-0",
@@ -3118,8 +3118,8 @@
         "puntenTellen": true
       },
       {
-        "id": "2026-12-16_Mutten_vs_Michiel_2-0",
-        "datum": "2026-12-16",
+        "id": "2026-12-18_Mutten_vs_Michiel_2-0",
+        "datum": "2026-12-18",
         "thuis": "Mutten",
         "uit": "Michiel",
         "uitslag": "2-0",
@@ -3127,8 +3127,8 @@
         "puntenTellen": true
       },
       {
-        "id": "2026-12-16_Mutten_vs_Jari_2-1",
-        "datum": "2026-12-16",
+        "id": "2026-12-18_Mutten_vs_Jari_2-1",
+        "datum": "2026-12-18",
         "thuis": "Mutten",
         "uit": "Jari",
         "uitslag": "2-1",
@@ -3136,8 +3136,8 @@
         "puntenTellen": true
       },
       {
-        "id": "2026-12-16_Mutten_vs_Milan_2-1",
-        "datum": "2026-12-16",
+        "id": "2026-12-18_Mutten_vs_Milan_2-1",
+        "datum": "2026-12-18",
         "thuis": "Mutten",
         "uit": "Milan",
         "uitslag": "2-1",
@@ -3152,8 +3152,8 @@
         "hoeveelheid": 1
       },
       {
-        "id": "2026-12-16_Mutten_48",
-        "datum": "2026-12-16",
+        "id": "2026-12-18_Mutten_48",
+        "datum": "2026-12-18",
         "hoeveelheid": 2
       }
     ],
@@ -3181,11 +3181,11 @@
     "verloren": 1,
     "legsPlus": 4,
     "legsMin": 2,
-    "punten": 5,
+    "punten": 6,
     "matchen": [
       {
-        "id": "2026-12-16_Cissen_vs_Nico B_0-2",
-        "datum": "2026-12-16",
+        "id": "2026-12-18_Cissen_vs_Nico B_0-2",
+        "datum": "2026-12-18",
         "thuis": "Cissen",
         "uit": "Nico B",
         "uitslag": "0-2",
@@ -3193,8 +3193,8 @@
         "puntenTellen": true
       },
       {
-        "id": "2026-12-16_Kristof T_vs_Cissen_0-2",
-        "datum": "2026-12-16",
+        "id": "2026-12-18_Kristof T_vs_Cissen_0-2",
+        "datum": "2026-12-18",
         "thuis": "Kristof T",
         "uit": "Cissen",
         "uitslag": "0-2",
@@ -3202,8 +3202,8 @@
         "puntenTellen": true
       },
       {
-        "id": "2026-12-16_Cissen_vs_Dave_2-0",
-        "datum": "2026-12-16",
+        "id": "2026-12-18_Cissen_vs_Dave_2-0",
+        "datum": "2026-12-18",
         "thuis": "Cissen",
         "uit": "Dave",
         "uitslag": "2-0",
@@ -3213,14 +3213,14 @@
     ],
     "boetes": [
       {
-        "id": "2026-12-16_Cissen_51",
-        "datum": "2026-12-16",
+        "id": "2026-12-18_Cissen_51",
+        "datum": "2026-12-18",
         "hoeveelheid": 3
       }
     ],
     "hoogsteWorpen": [
       {
-        "datum": "2026-12-16",
+        "datum": "2026-12-18",
         "score": 138,
         "hoeveelheid": 1
       }
@@ -3242,11 +3242,11 @@
     "verloren": 1,
     "legsPlus": 5,
     "legsMin": 2,
-    "punten": 6,
+    "punten": 7,
     "matchen": [
       {
-        "id": "2026-12-16_Cissen_vs_Nico B_0-2",
-        "datum": "2026-12-16",
+        "id": "2026-12-18_Cissen_vs_Nico B_0-2",
+        "datum": "2026-12-18",
         "thuis": "Cissen",
         "uit": "Nico B",
         "uitslag": "0-2",
@@ -3254,8 +3254,8 @@
         "puntenTellen": true
       },
       {
-        "id": "2026-12-16_Dave_vs_Nico B_0-2",
-        "datum": "2026-12-16",
+        "id": "2026-12-18_Dave_vs_Nico B_0-2",
+        "datum": "2026-12-18",
         "thuis": "Dave",
         "uit": "Nico B",
         "uitslag": "0-2",
@@ -3263,8 +3263,8 @@
         "puntenTellen": true
       },
       {
-        "id": "2026-12-16_Nico B_vs_Kristof T_1-2",
-        "datum": "2026-12-16",
+        "id": "2026-12-18_Nico B_vs_Kristof T_1-2",
+        "datum": "2026-12-18",
         "thuis": "Nico B",
         "uit": "Kristof T",
         "uitslag": "1-2",
@@ -3274,8 +3274,8 @@
     ],
     "boetes": [
       {
-        "id": "2026-12-16_Nico B_50",
-        "datum": "2026-12-16",
+        "id": "2026-12-18_Nico B_50",
+        "datum": "2026-12-18",
         "hoeveelheid": 5
       }
     ],

@@ -81,39 +81,39 @@ Datum;Speler1;Score1;Score2;Speler2;Groep
 20/11/2026;Mutten;2;0;Dave;Groep4
 20/11/2026;Jari;2;0;Dave;Groep4
 20/11/2026;Milan;0;2;Mutten;Groep4
-16/12/2026;Chris;0;2;Diego;Groep1
-16/12/2026;Kurt;1;2;Digo;Groep1
-16/12/2026;Dylan;2;1;Chris;Groep1
-16/12/2026;Diego;2;0;Kurt;Groep1
-16/12/2026;Digo;1;2;Chris;Groep1
-16/12/2026;Diego;1;2;Dylan;Groep1
-16/12/2026;Kurt;0;2;Chris;Groep1
-16/12/2026;Digo;1;2;Dylan;Groep1
-16/12/2026;Diego;2;0;Digo;Groep1
-16/12/2026;Dylan;2;0;Kurt;Groep1
-16/12/2026;Dante;0;2;Nico D;Groep2
-16/12/2026;Kenji;2;1;Bjorn;Groep2
-16/12/2026;Ewoud;0;2;Dante;Groep2
-16/12/2026;Nico D;0;2;Kenji;Groep2
-16/12/2026;Bjorn;2;1;Dante;Groep2
-16/12/2026;Nico D;2;1;Ewoud;Groep2
-16/12/2026;Kenji;2;0;Dante;Groep2
-16/12/2026;Bjorn;2;0;Ewoud;Groep2
-16/12/2026;Nico D;1;2;Bjorn;Groep2
-16/12/2026;Ewoud;0;2;Kenji;Groep2
-16/12/2026;Philippe;2;0;Mutten;Groep3
-16/12/2026;Michiel;0;2;Milan;Groep3
-16/12/2026;Jari;0;2;Philippe;Groep3
-16/12/2026;Mutten;2;0;Michiel;Groep3
-16/12/2026;Milan;1;2;Philippe;Groep3
-16/12/2026;Mutten;2;1;Jari;Groep3
-16/12/2026;Michiel;1;2;Philippe;Groep3
-16/12/2026;Milan;1;2;Jari;Groep3
-16/12/2026;Mutten;2;1;Milan;Groep3
-16/12/2026;Jari;2;1;Michiel;Groep3
-16/12/2026;Kristof T;2;0;Dave;Groep4
-16/12/2026;Cissen;0;2;Nico B;Groep4
-16/12/2026;Kristof T;0;2;Cissen;Groep4
-16/12/2026;Dave;0;2;Nico B;Groep4
-16/12/2026;Nico B;1;2;Kristof T;Groep4
-16/12/2026;Cissen;2;0;Dave;Groep4
+18/12/2026;Chris;0;2;Diego;Groep1
+18/12/2026;Kurt;1;2;Digo;Groep1
+18/12/2026;Dylan;2;1;Chris;Groep1
+18/12/2026;Diego;2;0;Kurt;Groep1
+18/12/2026;Digo;1;2;Chris;Groep1
+18/12/2026;Diego;1;2;Dylan;Groep1
+18/12/2026;Kurt;0;2;Chris;Groep1
+18/12/2026;Digo;1;2;Dylan;Groep1
+18/12/2026;Diego;2;0;Digo;Groep1
+18/12/2026;Dylan;2;0;Kurt;Groep1
+18/12/2026;Dante;0;2;Nico D;Groep2
+18/12/2026;Kenji;2;1;Bjorn;Groep2
+18/12/2026;Ewoud;0;2;Dante;Groep2
+18/12/2026;Nico D;0;2;Kenji;Groep2
+18/12/2026;Bjorn;2;1;Dante;Groep2
+18/12/2026;Nico D;2;1;Ewoud;Groep2
+18/12/2026;Kenji;2;0;Dante;Groep2
+18/12/2026;Bjorn;2;0;Ewoud;Groep2
+18/12/2026;Nico D;1;2;Bjorn;Groep2
+18/12/2026;Ewoud;0;2;Kenji;Groep2
+18/12/2026;Philippe;2;0;Mutten;Groep3
+18/12/2026;Michiel;0;2;Milan;Groep3
+18/12/2026;Jari;0;2;Philippe;Groep3
+18/12/2026;Mutten;2;0;Michiel;Groep3
+18/12/2026;Milan;1;2;Philippe;Groep3
+18/12/2026;Mutten;2;1;Jari;Groep3
+18/12/2026;Michiel;1;2;Philippe;Groep3
+18/12/2026;Milan;1;2;Jari;Groep3
+18/12/2026;Mutten;2;1;Milan;Groep3
+18/12/2026;Jari;2;1;Michiel;Groep3
+18/12/2026;Kristof T;2;0;Dave;Groep4
+18/12/2026;Cissen;0;2;Nico B;Groep4
+18/12/2026;Kristof T;0;2;Cissen;Groep4
+18/12/2026;Dave;0;2;Nico B;Groep4
+18/12/2026;Nico B;1;2;Kristof T;Groep4
+18/12/2026;Cissen;2;0;Dave;Groep4
